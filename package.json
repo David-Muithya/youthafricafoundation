@@ -1,0 +1,28 @@
+{
+  "name": "youthafricafoundation",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/David-Muithya/youthafricafoundation.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/David-Muithya/youthafricafoundation/issues"
+  },
+  "homepage": "https://github.com/David-Muithya/youthafricafoundation#readme",
+  "devDependencies": {
+    "@tailwindcss/typography": "^0.5.20",
+    "autoprefixer": "^10.5.0",
+    "postcss": "^8.5.15",
+    "tailwindcss": "^4.3.1",
+    "tailwindcss-cli": "^0.1.2"
+  }
+}

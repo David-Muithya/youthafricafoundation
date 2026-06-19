@@ -1,0 +1,34 @@
+# Environment variables (never commit secrets!)
+.env
+.env.local
+.env.production
+.dev.vars
+
+# Dependencies
+node_modules/
+package-lock.json
+
+# Build output
+dist/
+build/
+*.tsbuildinfo
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Cloudflare files
+.wrangler/
+.deployed
