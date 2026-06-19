@@ -1,0 +1,26 @@
+# M-Pesa Daraja API Credentials
+MPESA_CONSUMER_KEY=your_consumer_key_here
+MPESA_CONSUMER_SECRET=your_consumer_secret_here
+MPESA_PASSKEY=your_passkey_here
+MPESA_SHORTCODE=174379
+MPESA_ENVIRONMENT=sandbox
+
+# Resend Email API Key
+RESEND_API_KEY=re_your_resend_api_key
+
+# Sentry DSN
+SENTRY_DSN=https://your_sentry_dsn@ingest.sentry.io/project_id
+
+# PostHog API Key
+POSTHOG_API_KEY=phc_your_posthog_key_here
+
+# PayPal Credentials (if using)
+PAYPAL_CLIENT_ID=your_paypal_client_id
+PAYPAL_SECRET=your_paypal_secret
+PAYPAL_ENVIRONMENT=sandbox
+
+# JWT Secret (for CSRF tokens)
+JWT_SECRET=your_jwt_secret_here
+
+# Frontend URL (for CORS)
+ALLOWED_ORIGIN=http://localhost:3000
